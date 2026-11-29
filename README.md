@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-possible-bipartition](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0922-possible-bipartition) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1462-course-schedule-iv](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/1462-course-schedule-iv) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Breadth-First Search
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1462-course-schedule-iv](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/1462-course-schedule-iv) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Union Find
 |  |
@@ -423,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0743-network-delay-time) |
 | [0886-possible-bipartition](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0886-possible-bipartition) |
+| [1462-course-schedule-iv](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/1462-course-schedule-iv) |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Trie
@@ -500,6 +503,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0210-course-schedule-ii) |
+| [1462-course-schedule-iv](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/1462-course-schedule-iv) |
 ## Bitmask
 |  |
 | ------- |
