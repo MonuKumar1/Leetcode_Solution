@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0494-target-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0658-find-k-closest-elements](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0658-find-k-closest-elements) |
+| [0682-baseball-game](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0682-baseball-game) |
 | [0721-accounts-merge](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0721-accounts-merge) |
 | [0729-my-calendar-i](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0729-my-calendar-i) |
 | [0778-swim-in-rising-water](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0778-swim-in-rising-water) |
@@ -519,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0067-add-binary) |
+| [0682-baseball-game](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0682-baseball-game) |
 | [1094-car-pooling](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/1094-car-pooling) |
 ## Enumeration
 |  |
@@ -559,6 +561,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0143-reorder-list) |
+| [0682-baseball-game](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0682-baseball-game) |
 ## Knapsack Problem
 |  |
 | ------- |
