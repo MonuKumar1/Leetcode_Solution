@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0127-word-ladder](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0127-word-ladder) |
 | [0207-course-schedule](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0322-coin-change) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0097-interleaving-string) |
+| [0127-word-ladder](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0127-word-ladder) |
 | [0132-palindrome-partitioning-ii](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0140-word-break-ii) |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0049-group-anagrams) |
+| [0127-word-ladder](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0140-word-break-ii) |
@@ -620,4 +623,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/1584-min-cost-to-connect-all-points) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
