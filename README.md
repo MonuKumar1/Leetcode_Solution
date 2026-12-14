@@ -291,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0146-lru-cache) |
 | [0229-majority-element-ii](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0347-top-k-frequent-elements) |
@@ -513,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0146-lru-cache) |
 | [0355-design-twitter](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0355-design-twitter) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Divide and Conquer
@@ -611,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0146-lru-cache) |
 | [0355-design-twitter](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0355-design-twitter) |
 | [0729-my-calendar-i](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0729-my-calendar-i) |
 ## Segment Tree
@@ -687,4 +690,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0678-valid-parenthesis-string) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
