@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0127-word-ladder) |
 | [0207-course-schedule](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0210-course-schedule-ii) |
+| [0279-perfect-squares](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0322-coin-change) |
 | [0399-evaluate-division](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0417-pacific-atlantic-water-flow) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0152-maximum-product-subarray) |
+| [0279-perfect-squares](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0377-combination-sum-iv) |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0168-excel-sheet-column-title) |
 | [0268-missing-number](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0268-missing-number) |
+| [0279-perfect-squares](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0279-perfect-squares) |
 | [0396-rotate-function](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0396-rotate-function) |
 | [0788-rotated-digits](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0788-rotated-digits) |
 | [0923-super-egg-drop](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0923-super-egg-drop) |
@@ -636,6 +639,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0279-perfect-squares) |
 | [0494-target-sum](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
@@ -697,4 +701,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0146-lru-cache) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
