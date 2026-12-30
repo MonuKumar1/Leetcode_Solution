@@ -18,7 +18,8 @@ class Solution {
 
         if(left !=null && right !=null)return root;
         if(left!=null)return left;
-        else return right;
+        else if(root!=null)return right;
+        else return null;
 
 
     }
