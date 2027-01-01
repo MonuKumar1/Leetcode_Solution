@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0140-word-break-ii) |
 | [0168-excel-sheet-column-title](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0168-excel-sheet-column-title) |
+| [0394-decode-string](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0394-decode-string) |
 | [0399-evaluate-division](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0399-evaluate-division) |
 | [0567-permutation-in-string](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0647-palindromic-substrings) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0143-reorder-list) |
+| [0394-decode-string](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0394-decode-string) |
 | [2550-count-collisions-of-monkeys-on-a-polygon](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/2550-count-collisions-of-monkeys-on-a-polygon) |
 ## Greedy
 |  |
@@ -662,6 +664,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0143-reorder-list) |
+| [0394-decode-string](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0682-baseball-game) |
 | [0853-car-fleet](https://github.com/MonuKumar1/Leetcode_Solution/tree/master/0853-car-fleet) |
